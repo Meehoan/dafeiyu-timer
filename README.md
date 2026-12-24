@@ -4,7 +4,32 @@
 
 **项目改编与维护：西顾（[Meehoan](https://github.com/Meehoan)）**。产品构思、体验和验证由西顾主导，工程实现与测试由 OpenAI Dot 协助。基于 [Dorodoro](https://github.com/PyromancerBoom/dorodoro)（Priyansh）改编，角色动画来自 [dsh-pet](https://github.com/PC2005-cloud/dsh-pet)，并非 DeepSeek 官方产品。
 
-![大肥鱼](pets/dafeiyu/idle_00.png)
+**占用内存极低 · 可爱动画与互动台词 · 免费、免安装、完全离线。** 没有常驻大模型、账号、广告或联网服务。用户在 Windows 任务管理器观察到两个进程合计约 30.9 MB；另一次独立实测约 47 MiB。实际占用随设备及系统状态变化。
+
+## 可爱的小动作与台词
+
+<table>
+  <tr>
+    <td align="center"><img src="docs/previews/happy.gif" width="230" alt="点击后的开心跃动"><br>开心跃动</td>
+    <td align="center"><img src="docs/previews/tickle.gif" width="230" alt="点击后的挠痒笑"><br>挠痒咯咯笑</td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td align="center"><img src="docs/previews/focus.png" width="180" alt="专注台词"><br>专注中</td>
+    <td align="center"><img src="docs/previews/break.png" width="180" alt="休息台词"><br>休息时</td>
+    <td align="center"><img src="docs/previews/complete.png" width="180" alt="完成台词"><br>完成一轮</td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td align="center"><img src="docs/previews/walking.gif" width="660" alt="休息散步，左右折返"><br>休息时沿屏幕底部散步</td>
+  </tr>
+</table>
+
+*以上是使用实际程序素材、台词及动画节奏在干净背景上的演示渲染；点击仅展示角色区域。角色原型：上善无形；形象：ZipZipPipe；动画：[dsh-pet](https://github.com/PC2005-cloud/dsh-pet)。演示素材遵循 CC BY-NC-SA 4.0，详见[演示署名](docs/previews/README.md)。*
 
 ## 下载与使用
 
