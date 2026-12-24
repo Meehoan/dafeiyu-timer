@@ -215,6 +215,7 @@ class DorodoroApp:
         self.canvas.bind("<ButtonPress-1>", self._press_pet)
         self.canvas.bind("<B1-Motion>", self._drag_pet)
         self.canvas.bind("<ButtonRelease-1>", self._release_pet)
+        self.canvas.bind("<ButtonPress-3>", self._right_click_pet)
         self.root.bind("<Escape>", lambda _event: self._hide_card())
 
     def _press_pet(self, event):
@@ -243,12 +244,17 @@ class DorodoroApp:
             return
         del self._pointer_origin
         if not self._dragged:
-            self._toggle_card()
             self._click_feedback()
             return
         self.home_position = (self.root.winfo_x(), self.root.winfo_y())
         self.settings["x"], self.settings["y"] = self.home_position
         self._save_settings()
+
+    def _right_click_pet(self, _event):
+        # Right button alone owns the control panel; press toggles before
+        # the existing delayed focus-out dismissal can run.
+        self._toggle_card()
+        return "break"
 
     def _toggle_card(self):
         if not self.card.visible:
@@ -476,7 +482,7 @@ class DorodoroApp:
         self._render_speech()
 
     def _click_feedback(self):
-        # Panel toggling is never throttled, only transient feedback is.
+        # Throttle only transient left-button feedback.
         now = time.monotonic()
         if now - self._last_click_at < 0.65:
             return
