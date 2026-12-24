@@ -1,0 +1,18 @@
+{
+  "happy": [
+    "click_happy_00.png",
+    "click_happy_01.png",
+    "click_happy_02.png",
+    "click_happy_03.png",
+    "click_happy_04.png",
+    "click_happy_05.png"
+  ],
+  "tickle": [
+    "click_tickle_00.png",
+    "click_tickle_01.png",
+    "click_tickle_02.png",
+    "click_tickle_03.png",
+    "click_tickle_04.png",
+    "click_tickle_05.png"
+  ]
+}
